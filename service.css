@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    line-height: 1.5;
+   
+    color: #433f63;
+
+}
+
+header {
+    background-color: black;
+    padding: 18px;
+    width: 100%;
+         position: relative;
+         animation: slideDown 1.5s ease-out;
+  }
+@keyframes slideDown {
+  from {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.Linkedin {
+    width: 55px;
+    margin-left: 1500px;
+}
+.Linkedin1{
+    width: 55px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    margin-left: 40px;
+    gap: 50px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+nav a:active {
+    color: rgba(180, 118, 254, 1);
+}
+nav a:hover {
+    color: rgba(255, 203, 114, 1);
+}
+nav  .service:visited {
+    color: rgba(180, 118, 254, 1);
+}
+nav a:link {
+    color: white;
+}
+
+nav img {
+    width: 90px;
+}
+a {
+    text-decoration: none;
+    color: #077bff;
+}
+ul {
+    list-style: none;
+}
+li {
+    margin-bottom: 10px;
+}
+     
+   .my-design {
+       margin: 100px 0 0 200px;
+       width: 70%;
+       height: 450px;
+       display: flex;
+       justify-content: center;
+       gap: 10px;
+       margin-left: 300px;
+   }
+   .my-design img {
+       width: 10%;
+       height: 100%;
+       object-fit: cover;
+       border-radius: 10px;
+       border: 2px solid rgba(255, 255, 255, 0.684);
+       transition: all ease-in-out 0.5s;
+   }
+   .my-design img:hover {
+        width: 45%;
+   }
+.container {
+    max-width: 1100px;
+    background-color: #f8fafe;
+    border-radius: 10px;
+    padding: 50px 50px;
+    margin: 80px 330px;
+    margin-left: 450px;
+}
+.pricing {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card h2 {
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    padding: 15px;
+    color: #333;
+    background: #f8fafe;
+}
+.card-pro h2 {
+    background: linear-gradient(90deg, rgba(194, 227, 255, 1) 13%, rgba(180, 118, 254, 1) 100%);
+    color: #fff;
+}
+.card-enterprise {
+      background: linear-gradient(90deg, rgba(255, 177, 194, 1) 13%, rgba(255, 203, 114, 1) 100%);
+     color: #fff; 
+}
+.card .price {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.card .price span {
+    margin: 20px;
+}
+.card .price sup {
+    font-size: 18px;
+    position: relative;
+    left: -5px;
+}
+.card .price span {
+    font-size: 18px;
+    margin-left: 5px;
+}
+.card .main-text {
+    font-size: 14px;
+    margin-bottom: 50px;
+}
+.btn {
+    display: block;
+    background-color: #fff;
+    color: #27264b;
+    border: 1px solid #27264b;
+    border-radius: 5px;
+    padding: 15px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn:hover {
+    background: #27264b;
+    color: #fff;
+}
+.btn-primary:hover {
+    background: #fff;
+    color: #27264b;
+}
+.card ul {
+    text-align: center;
+    margin-top: 50px;
+}
+.card-enterprise ul li {
+    color: Olive Green;
+}
+
+.card ul li {
+    color: #16ed2f;
+    margin-right: 10px;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10%;
+  font-size: 14px;
+  color: black;
+  background-color: #f5f5f5;
+  height: 4vw;
+  width: 100%;
+  align-items: center;
+}
+footer nav  {
+  display: flex;
+  gap: 30px;
+}
+footer nav a {
+  color: black;
+}
+  .box {
+    position: relative;
+    width: 480px;
+    height: 520px;
+    background-color: #1c1c1c;
+    border-radius: 80px;
+    overflow: hidden;
+    z-index: 1;
+    
+    
+    
+  }
+  .my-loggin {
+   margin-top: 60px;
+   margin-left: 650px;
+   width: 700px;
+   height: 750px;
+   background-color: #23242a;
+   padding: 40px 500x;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 20px;
+   box-shadow: 0px 0px 15px 10px rgba(255, 255, 255, 0.5);
+   flex-direction: column;
+   gap: 30px;
+  }
+  .box::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 380px;
+    height: 420px;
+    background: linear-gradient(0deg, transparent, #1fe83a, #1fe83a);
+    transform-origin: bottom right;
+    animation: animate 6s linear infinite;
+  }
+    .box::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 380px;
+    height: 420px;
+    background: linear-gradient(0deg, transparent, #9be81f, #e8981f);
+    transform-origin: bottom right;
+    animation: animate 6s linear infinite;
+    animation-delay: -3s;
+  }
+  @keyframes animate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+  }
+  .form {
+    position: absolute;
+    inset: 2px;
+    border-radius: 80px;
+    background-color: #28292d;
+    z-index: 10;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  .form h2 {
+    color: #fff;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .form .input {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  .form .input .inputBox {
+    margin-top: 10px;
+  }
+  .form .input .inputBox label {
+    display: block;
+    color: #fff;
+    margin-bottom: 5px;
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  .form .input .inputBox  input {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    border: 2px  solid #e9dc1e;
+    outline: none;
+    padding: 5px 15px;
+    background: transparent;
+    color: #ffffffff;
+    font-size: 18px;
+    border-radius: 50px;
+    transition: box-shadow 0.3s ease, border-color 0.3 ease;
+  }
+  .form .input .inputBox:hover {
+    border-color: #f1e430;
+    box-shadow: 0px 0px 10px 5px rgba(233, 228, 30, 0.5);
+  }
+  .form .input .inputBox input[type="submit"] {
+    cursor: pointer;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    position: relative;
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    padding: 5px 15px;
+    background: #e9dc1e;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 50px;
+    transition: box-shadow 0.3 ease, background-color 0.3 ease;
+  }
+  .form .input .inputBox input[type="submit"]:hover {
+    background: linear-gradient(315deg, #c8ff02, #e9a21e);
+  }
+  .form .input .inputBox input[type="submit"]:active {
+     color: rgba(255, 255, 255, 0.521);
+     background: #c8ff02;
+  }
+  .forgot {
+    margin-top: 10px;
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+  .forgot a {
+    color: #9be81f;
+  }
+    .section-divider {
+   width: 100vw;
+   height: 1px;
+   background-color: #eee;
+   border: none;
+ display: block;
+ flex: none;
+ margin-bottom: 60px;
+ box-shadow: inset 0 -10px 15px -5px rgba(0, 0, 0, 0.2);
+ border-bottom-left-radius: 12px;
+ border-bottom-right-radius: 12px;
+ background: #ffffff;
+ overflow: hidden;
+ padding-bottom: 30px;
+  }
+          .free-space {
+            height: 4vh;
+        }
+  
